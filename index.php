@@ -8,9 +8,9 @@
         <section class="section">
             <div class="container">
                 <div class="card">
-                   <div class="card-title">
+                   <!-- <div class="card-title">
                     <h1>CARD DATA</h1>
-                   </div>
+                   </div> -->
                    <div class="btn">
                                  <button id="promise">
                                  promise
